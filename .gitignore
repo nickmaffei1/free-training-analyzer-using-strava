@@ -1,0 +1,19 @@
+config/
+.env
+*.pyc
+__pycache__/
+.venv/
+*.egg-info/
+dist/
+.DS_Store
+
+# Generated reports (contain personal training data)
+reports/*.html
+reports/*.md
+reports/*.log
+
+# Personal health context (private)
+src/claude_projects/data/
+
+# Claude Code configuration (personal)
+.claude/
